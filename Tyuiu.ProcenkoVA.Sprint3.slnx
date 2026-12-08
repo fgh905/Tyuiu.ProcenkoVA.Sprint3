@@ -9,6 +9,11 @@
     <Project Path="Tyuiu.ProcenkoVA.Sprint3.Task1.V6.Test/Tyuiu.ProcenkoVA.Sprint3.Task1.V6.Test.csproj" />
     <Project Path="Tyuiu.ProcenkoVA.Sprint3.Task1.V6/Tyuiu.ProcenkoVA.Sprint3.Task1.V6.csproj" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.ProcenkoVA.Sprint3.Task2.V20.Lib/Tyuiu.ProcenkoVA.Sprint3.Task2.V20.Lib.csproj" />
+    <Project Path="Tyuiu.ProcenkoVA.Sprint3.Task2.V20.Test/Tyuiu.ProcenkoVA.Sprint3.Task2.V20.Test.csproj" />
+    <Project Path="Tyuiu.ProcenkoVA.Sprint3.Task2.V20/Tyuiu.ProcenkoVA.Sprint3.Task2.V20.csproj" />
+  </Folder>
   <Folder Name="/Task3/">
     <Project Path="Tyuiu.ProcenkoVA.Sprint3.Task3.V15.Lib/Tyuiu.ProcenkoVA.Sprint3.Task3.V15.Lib.csproj" />
     <Project Path="Tyuiu.ProcenkoVA.Sprint3.Task3.V15.Test/Tyuiu.ProcenkoVA.Sprint3.Task3.V15.Test.csproj" />
